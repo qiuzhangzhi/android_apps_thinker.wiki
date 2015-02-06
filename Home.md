@@ -7,7 +7,7 @@ Welcome to the android_apps_thinker wiki!
 6.排序
 7.网络功能
 8.图片功能
-
+9.item ContextMemu 删除
 3.进度条？快进、快退？
 4.wakeLock wifiLock
 

@@ -11,5 +11,8 @@ Welcome to the android_apps_thinker wiki!
 3.进度条？快进、快退？
 4.wakeLock wifiLock
 
+bug:
+1.在专辑里面选择一首歌播放，回到播放列表点击下一曲 播放错误
+
 
 
